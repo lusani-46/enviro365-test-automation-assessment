@@ -19,3 +19,10 @@ Candidate: Lusani Judith Nempumbuluni
 ## Screenshots
 
 Screenshots demonstrating successful and unsuccessful login scenarios are included in the screenshots folder.
+
+## Technologies Used
+
+- JavaScript
+- Selenium WebDriver
+- Git
+- GitHub
